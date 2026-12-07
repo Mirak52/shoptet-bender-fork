@@ -79,6 +79,7 @@ export default env => {
         'process.env.REACT_URL_ESHOP_RESERVATION_ITEMS': JSON.stringify(isProduction ? process.env.REACT_URL_ESHOP_RESERVATION_ITEMS_PROD : process.env.REACT_URL_ESHOP_RESERVATION_ITEMS_DEV),
         'process.env.REACT_URL_VALIDATE_COUPON': JSON.stringify(isProduction ? process.env.REACT_URL_VALIDATE_COUPON_PROD : process.env.REACT_URL_VALIDATE_COUPON_DEV),                                
         'process.env.REACT_URL_REDEEM_COUPON': JSON.stringify(isProduction ? process.env.REACT_URL_REDEEM_COUPON_PROD : process.env.REACT_URL_REDEEM_COUPON_DEV),
+        'process.env.REACT_URL_REQUEST_FREE_RESERVATION': JSON.stringify(isProduction ? process.env.REACT_URL_REQUEST_FREE_RESERVATION_PROD : process.env.REACT_URL_REQUEST_FREE_RESERVATION_DEV),
         'process.env.REACT_URL_FRONTEND_CUSTOMIZATION': JSON.stringify(isProduction ? process.env.REACT_URL_FRONTEND_CUSTOMIZATION_PROD : process.env.REACT_URL_FRONTEND_CUSTOMIZATION_DEV),
         'process.env.REACT_DSN_SENTRY': JSON.stringify(process.env.SENTRY_DSN ?? ''),
         'process.env.REACT_URL_EVENT_SEATMAP': JSON.stringify(isProduction ? process.env.REACT_URL_EVENT_SEATMAP_PROD : process.env.REACT_URL_EVENT_SEATMAP_DEV),
